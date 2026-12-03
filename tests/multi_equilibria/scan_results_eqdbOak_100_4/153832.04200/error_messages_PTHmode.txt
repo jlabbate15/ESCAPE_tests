@@ -1,0 +1,16 @@
+alpha_crit, C_KBM, De_chie_etg, nFC_x0, ncx_x0_ratio, psi_N_inner, message
+153832.04200, 2.154, 10.0, 0.1, 1e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 33 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153832.04200, 2.154, 10.0, 0.1, 1e+17, 3.043, 0.8500, Nonlinear solve failed to converge after 42 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153832.04200, 2.154, 10.0, 0.1, 1e+17, 7.356, 0.8500, Nonlinear solve failed to converge after 33 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153832.04200, 2.154, 10.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153832.04200, 10.0, 10.0, 0.1, 1e+17, 7.356, 0.8500, Nonlinear solve failed to converge after 25 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH

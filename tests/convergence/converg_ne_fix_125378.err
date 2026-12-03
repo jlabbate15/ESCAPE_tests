@@ -1,0 +1,6 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+[feynman:1298733] tcp_peer_recv_connect_ack: invalid header type: 50
+[feynman:1298733] tcp_peer_recv_connect_ack: invalid header type: 46
+[feynman:1298733] tcp_peer_recv_connect_ack: invalid header type: 49
+[feynman:1298733] tcp_peer_recv_connect_ack: invalid header type: 54

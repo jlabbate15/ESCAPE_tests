@@ -1,0 +1,38 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on zeffped=4.224484333535767 is above bound of 4.0
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on zeffped=5.144779721805968 is above bound of 4.0
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on zeffped=4.793064190686845 is above bound of 4.0
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on zeffped=4.0402777107491925 is above bound of 4.0
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on zeffped=4.159552375679922 is above bound of 4.0
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on zeffped=4.615848606126024 is above bound of 4.0
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86

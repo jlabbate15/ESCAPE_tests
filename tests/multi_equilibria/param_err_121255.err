@@ -1,0 +1,4 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+slurmstepd-localhost: error: *** JOB 121255 ON localhost CANCELLED AT 2026-07-22T05:26:38 DUE TO TIME LIMIT ***
+(null): Forwarding signal 18 to job

@@ -1,0 +1,94 @@
+alpha_crit, C_KBM, De_chie_etg, nFC_x0, ncx_x0_ratio, psi_N_inner, message
+157381.03200, 0.1, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 0.1, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 3 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 0.1, 0.1, 1.0, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 28 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 0.1, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 22 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 0.1, 1.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 0.1, 1.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 44 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 0.1, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 19 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 6 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 24 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 0.1, 1.0, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 35 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 1.0, 0.1, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.857e-06); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 1.0, 1.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 3 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 1.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 20 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 1.0, 10.0, 0.1, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.196e-05); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 1.0, 10.0, 0.1, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.045e-04); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 1.0, 10.0, 1.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.128e-05); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 10.0, 0.1, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.636e-01); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 10.0, 0.1, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 33 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 13 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 3 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 0.1, 1.0, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+157381.03200, 10.0, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+157381.03200, 10.0, 1.0, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.634e-01); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 10.0, 1.0, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 33 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 1.0, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 13 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 1.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 3 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 1.0, 1.0, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+157381.03200, 10.0, 1.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+157381.03200, 10.0, 1.0, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.412e-01); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 10.0, 10.0, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.928e-01); consider increasing picard_max_it or setting picard_relax < 1.
+157381.03200, 10.0, 10.0, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 33 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 10.0, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 13 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 10.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 3 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+157381.03200, 10.0, 10.0, 1.0, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+157381.03200, 10.0, 10.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+157381.03200, 10.0, 10.0, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.598e-01); consider increasing picard_max_it or setting picard_relax < 1.

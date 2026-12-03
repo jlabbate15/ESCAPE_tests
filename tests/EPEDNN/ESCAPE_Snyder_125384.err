@@ -1,0 +1,302 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+    Updating registry at `/mnt/codes/jal2351/.julia/registries/General`
+┌ Info: The General registry is installed via git. Consider reinstalling it via
+│ the newer faster direct from tarball format by running:
+│   pkg> registry rm General; registry add General
+└ 
+    Updating git-repo `https://github.com/JuliaRegistries/General.git`
+┌ Error: Some registries failed to update:
+│     — /mnt/codes/jal2351/.julia/registries/General — failed to fetch from repo: failed to fetch from https://github.com/JuliaRegistries/General.git, error: GitError(Code:ERROR, Class:Indexer, missing delta bases)
+└ @ Pkg.Registry /mnt/codes/jal2351/venv/julia_env/pyjuliapkg/install/share/julia/stdlib/v1.11/Pkg/src/Registry/Registry.jl:546
+   Resolving package versions...
+    Updating `/mnt/codes/jal2351/venv/julia_env/Project.toml`
+  [e64856f0] + EPEDNN v1.0.7 `~/software/saarelma-conner-ped/dependencies/EPEDNN.jl`
+  [6099a3de] + PythonCall v0.9.35
+⌅ [458c3c95] + OpenSSL_jll v3.0.20+0
+    Updating `/mnt/codes/jal2351/venv/julia_env/Manifest.toml`
+  [47edcb42] + ADTypes v1.22.1
+  [621f4979] + AbstractFFTs v1.5.0
+  [79e6a3ab] + Adapt v4.7.0
+  [66dad0bd] + AliasTables v1.1.3
+  [a9b6321e] + Atomix v1.1.3
+  [fbb218c0] + BSON v0.3.9
+  [fa961155] + CEnum v0.5.0
+  [082447d4] + ChainRules v1.73.0
+  [d360d2e6] + ChainRulesCore v1.26.1
+  [bbf7d656] + CommonSubexpressions v0.3.1
+  [34da2185] + Compat v4.18.1
+  [992eb4ea] + CondaPkg v0.2.36
+  [187b0558] + ConstructionBase v1.6.0
+  [9a962f9c] + DataAPI v1.16.0
+⌃ [864edb3b] + DataStructures v0.12.0
+  [e2d170a0] + DataValueInterfaces v1.0.0
+  [8bb1440f] + DelimitedFiles v1.9.1
+  [163ba53b] + DiffResults v1.1.0
+  [b552c78f] + DiffRules v1.16.0
+  [ffbed154] + DocStringExtensions v0.9.5
+  [e64856f0] + EPEDNN v1.0.7 `~/software/saarelma-conner-ped/dependencies/EPEDNN.jl`
+  [f151be2c] + EnzymeCore v0.8.20
+  [1a297f60] + FillArrays v1.16.0
+  [587475ba] + Flux v0.16.10
+  [f6369f11] + ForwardDiff v1.4.1
+  [d9f16b24] + Functors v0.5.2
+  [0c68f7d7] + GPUArrays v11.5.8
+  [46192b85] + GPUArraysCore v0.2.0
+  [076d061b] + HashArrayMappedTries v0.2.0
+  [7869d1d1] + IRTools v0.4.17
+  [92d709cd] + IrrationalConstants v0.2.6
+  [82899510] + IteratorInterfaceExtensions v1.0.0
+  [692b3bcd] + JLLWrappers v1.8.0
+  [682c06a0] + JSON v1.6.1
+  [63c18a36] + KernelAbstractions v0.9.41
+  [929cbde3] + LLVM v9.10.0
+  [2ab3a3ac] + LogExpFunctions v1.0.1
+  [c2834f40] + MLCore v1.0.2
+  [7e8f7934] + MLDataDevices v1.17.10
+  [f1d291b0] + MLUtils v0.4.9
+  [1914dd2f] + MacroTools v0.5.16
+  [c03570c3] + Memoize v0.4.4
+  [0b3b1443] + MicroMamba v0.1.15
+  [e1d29d7a] + Missings v1.2.0
+  [872c559c] + NNlib v0.9.37
+  [77ba4419] + NaNMath v1.1.4
+  [0b1bfda6] + OneHotArrays v0.2.11
+  [3bd65402] + Optimisers v0.4.7
+  [bac558e1] + OrderedCollections v2.0.1
+  [69de0a69] + Parsers v2.8.6
+  [fa939f87] + Pidfile v1.3.0
+⌅ [aea7be01] + PrecompileTools v1.2.1
+  [21216c6a] + Preferences v1.5.2
+  [33c8b6b6] + ProgressLogging v0.1.6
+  [43287f4e] + PtrArrays v1.4.0
+  [6099a3de] + PythonCall v0.9.35
+  [c1ae055f] + RealDot v0.1.0
+  [189a3867] + Reexport v1.2.2
+  [ae029012] + Requires v1.3.1
+  [431bcebd] + SciMLPublic v1.2.1
+  [7e506255] + ScopedValues v1.6.2
+  [6c6a2e73] + Scratch v1.3.0
+  [efcf1570] + Setfield v1.1.2
+  [605ecd9f] + ShowCases v0.1.0
+  [699a6c99] + SimpleTraits v0.9.6
+  [a2af1166] + SortingAlgorithms v1.2.3
+  [dc90abb0] + SparseInverseSubset v0.1.2
+  [276daf66] + SpecialFunctions v2.8.0
+  [90137ffa] + StaticArrays v1.9.18
+  [1e83bf80] + StaticArraysCore v1.4.4
+  [10745b16] + Statistics v1.11.1
+  [82ae8749] + StatsAPI v1.8.0
+  [2913bbd2] + StatsBase v0.34.12
+  [09ab397b] + StructArrays v0.7.3
+  [ec057cc2] + StructUtils v2.8.2
+  [3783bdb8] + TableTraits v1.0.1
+  [bd369af6] + Tables v1.13.0
+  [013be700] + UnsafeAtomics v0.3.1
+  [e17b2a0c] + UnsafePointers v1.0.0
+  [e88e6eb3] + Zygote v0.7.11
+  [700de1a5] + ZygoteRules v0.2.7
+  [dad2f222] + LLVMExtra_jll v0.0.43+1
+⌅ [458c3c95] + OpenSSL_jll v3.0.20+0
+  [efe28fd5] + OpenSpecFun_jll v0.5.6+0
+  [f8abcde7] + micromamba_jll v2.3.1+0
+  [4d7b5844] + pixi_jll v0.63.2+0
+  [0dad84c5] + ArgTools v1.1.2
+  [56f22d72] + Artifacts v1.11.0
+  [2a0f44e3] + Base64 v1.11.0
+  [ade2ca70] + Dates v1.11.0
+  [8ba89e20] + Distributed v1.11.0
+  [f43a241f] + Downloads v1.6.0
+  [7b1f6079] + FileWatching v1.11.0
+  [9fa8497b] + Future v1.11.0
+  [b77e0a4c] + InteractiveUtils v1.11.0
+  [4af54fe1] + LazyArtifacts v1.11.0
+  [b27032c2] + LibCURL v0.6.4
+  [76f85450] + LibGit2 v1.11.0
+  [8f399da3] + Libdl v1.11.0
+  [37e2e46d] + LinearAlgebra v1.11.0
+  [56ddb016] + Logging v1.11.0
+  [d6f4376e] + Markdown v1.11.0
+  [a63ad114] + Mmap v1.11.0
+  [ca575930] + NetworkOptions v1.2.0
+  [44cfe95a] + Pkg v1.11.0
+  [de0858da] + Printf v1.11.0
+  [9a3f8284] + Random v1.11.0
+  [ea8e919c] + SHA v0.7.0
+  [9e88b42a] + Serialization v1.11.0
+  [6462fe0b] + Sockets v1.11.0
+  [2f01184e] + SparseArrays v1.11.0
+  [4607b0f0] + SuiteSparse
+  [fa267f1f] + TOML v1.0.3
+  [a4e569a6] + Tar v1.10.0
+  [8dfed614] + Test v1.11.0
+  [cf7118a7] + UUIDs v1.11.0
+  [4ec0a83e] + Unicode v1.11.0
+  [e66e0078] + CompilerSupportLibraries_jll v1.1.1+0
+  [deac9b47] + LibCURL_jll v8.6.0+0
+  [e37daf67] + LibGit2_jll v1.7.2+0
+  [29816b5a] + LibSSH2_jll v1.11.0+1
+  [c8ffd9c3] + MbedTLS_jll v2.28.6+0
+  [14a3606d] + MozillaCACerts_jll v2023.12.12
+  [4536629a] + OpenBLAS_jll v0.3.27+1
+  [05823500] + OpenLibm_jll v0.8.5+0
+  [bea87d4a] + SuiteSparse_jll v7.7.0+0
+  [83775a58] + Zlib_jll v1.2.13+1
+  [8e850b90] + libblastrampoline_jll v5.11.0+0
+  [8e850ede] + nghttp2_jll v1.59.0+0
+  [3f19e933] + p7zip_jll v17.4.0+2
+        Info Packages marked with ⌃ and ⌅ have new versions available. Those with ⌃ may be upgradable, but those with ⌅ are restricted by compatibility constraints from upgrading. To see why use `status --outdated -m`
+    Updating registry at `/mnt/codes/jal2351/.julia/registries/General`
+    Updating git-repo `https://github.com/JuliaRegistries/General.git`
+┌ Error: Some registries failed to update:
+│     — /mnt/codes/jal2351/.julia/registries/General — failed to fetch from repo: failed to fetch from https://github.com/JuliaRegistries/General.git, error: GitError(Code:ERROR, Class:Indexer, missing delta bases)
+└ @ Pkg.Registry /mnt/codes/jal2351/venv/julia_env/pyjuliapkg/install/share/julia/stdlib/v1.11/Pkg/src/Registry/Registry.jl:546
+   Resolving package versions...
+  No Changes to `/mnt/codes/jal2351/venv/julia_env/Project.toml`
+  No Changes to `/mnt/codes/jal2351/venv/julia_env/Manifest.toml`
+  No Changes to `/mnt/codes/jal2351/venv/julia_env/Project.toml`
+  No Changes to `/mnt/codes/jal2351/venv/julia_env/Manifest.toml`
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on betan=5.165722620134471 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.200369453030247 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.2601245952427655 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.341302539452332 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.615456350746464 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.474191142508893 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.521545481765986 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.653476354099063 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on betan=6.259631778819009 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.876424417557554 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.8441337952480685 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.9490891075798515 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86

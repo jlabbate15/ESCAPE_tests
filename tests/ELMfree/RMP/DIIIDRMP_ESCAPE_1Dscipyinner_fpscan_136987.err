@@ -1,0 +1,92 @@
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:260: UserWarning: gate_mode='steep_grad': the alpha averaging window [0.8454, 1.0] extends inside the grid's inner edge psin = 0.8500; alpha_bar is averaged over [0.8500, 1.0] only.
+  warnings.warn(
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:716: RuntimeWarning: overflow encountered in multiply
+  d2N = C_A6 * N * (dN - dN_in) - C_K * dN + C_N * dN ** 2
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:716: RuntimeWarning: overflow encountered in square
+  d2N = C_A6 * N * (dN - dN_in) - C_K * dN + C_N * dN ** 2
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:716: RuntimeWarning: invalid value encountered in multiply
+  d2N = C_A6 * N * (dN - dN_in) - C_K * dN + C_N * dN ** 2
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: A singular Jacobian encountered when solving the collocation system..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:260: UserWarning: gate_mode='steep_grad': the alpha averaging window [0.8458, 1.0] extends inside the grid's inner edge psin = 0.8500; alpha_bar is averaged over [0.8500, 1.0] only.
+  warnings.warn(
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:1345: RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_bc, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'.
+  return self.solve_sc_scipy(**kwargs)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: overflow encountered in square
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:844: RuntimeWarning: invalid value encountered in multiply
+  - C_K * dN + C_N * dN ** 2)
+/mnt/homes_global/jal2351/software/ESCAPE/src/saarelma_connor/solver_1d.py:843: RuntimeWarning: overflow encountered in multiply
+  d2N = (C_A * N * (dN - dN_in) - C_E * N
+/mnt/codes/jal2351/venv/lib/python3.10/site-packages/scipy/integrate/_bvp.py:1092: RuntimeWarning: invalid value encountered in divide
+  r_middle = 1.5 * col_res / h
+/mnt/codes/jal2351/venv/lib/python3.10/site-packages/scipy/integrate/_bvp.py:590: RuntimeWarning: invalid value encountered in divide
+  slope = (y[:, 1:] - y[:, :-1]) / h

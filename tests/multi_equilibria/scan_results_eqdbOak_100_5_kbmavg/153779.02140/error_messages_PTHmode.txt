@@ -1,0 +1,736 @@
+alpha_crit, C_KBM, De_chie_etg, nFC_x0, ncx_x0_ratio, psi_N_inner, message
+153779.02140, 0.1, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.1, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 2 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.1, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.1, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.316, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 7 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.316, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 6 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.1, 0.316, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 23 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.1, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 7 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.1, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 18 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.1, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 2 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.316, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 3 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.316, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 0.316, 0.316, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 19 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 1.0, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 2 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 23 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 13 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 31 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 1.0, 0.316, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.316, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 4 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.316, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 22 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.316, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 1.0, 0.316, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 6 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 562341325190349.06, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.231e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.777e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 3162277660168379.5, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.509e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 3162277660168379.5, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.944e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.837e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.383e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.821e-03); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.030e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.146e-03); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.611e-03); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.1, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 562341325190349.06, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.409e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.082e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 3162277660168379.5, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.376e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 3162277660168379.5, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.311e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.159e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.402e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.234e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.040e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.971e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.625e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.316, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.516e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.636e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.752e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.161e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.129e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.712e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.781e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.493e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 38 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.280e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 18 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 0.316, 1.0, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.951e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 1.0, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.194e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 1.0, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.934e-04); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 1.0, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.412e-06); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 0.316, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 562341325190349.06, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.558e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.759e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 3162277660168379.5, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.099e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 3162277660168379.5, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.125e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.665e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.738e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.468e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.421e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.236e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.316, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.694e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.759e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.558e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.721e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.036e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.352e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.228e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.808e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 49 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.635e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 45 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 1.0, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.215e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.745e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.590e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.990e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.748e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.842e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.548e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.517e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.322e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.866e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 1.0, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 42 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 1.0, 3.162, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.561e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 3.162, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.215e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 3.162, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.441e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 3.162, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.437e-05); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.004e-06); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 1.0, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.661e-06); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 562341325190349.06, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.242e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.022e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 3162277660168379.5, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.147e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 3162277660168379.5, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.466e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.847e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.852e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.546e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.553e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.324e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, Nonlinear solve failed to converge after 31 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.316, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.732e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.364e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.893e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.929e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.437e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.598e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.388e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.918e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.759e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 1.0, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.276e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.429e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.722e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.789e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.278e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.204e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.799e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.930e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.609e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.065e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 1.0, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 3.162, 3.162, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 3.162, 3.162, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.794e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.238e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.602e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.553e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.189e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.132e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.732e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.163e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 10.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.773e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 10.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.574e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 10.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.356e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 10.0, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.689e-05); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 3.162, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.810e-06); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 562341325190349.06, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.531e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.111e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 3162277660168379.5, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.167e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 3162277660168379.5, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.586e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.907e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.889e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.571e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.596e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.353e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, Nonlinear solve failed to converge after 26 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.316, 562341325190349.06, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.345e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 3162277660168379.5, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.608e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.010e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.999e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.582e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.681e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.441e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.953e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 35 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.799e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 28 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 1.0, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.915e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.719e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1.7782794100389228e+16, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.713e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.158e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.484e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.334e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.885e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.081e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.708e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.132e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 1.0, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 3.162, 10.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 3.162, 10.0, 3.162, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.719e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.784e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.957e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.202e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.601e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.415e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.930e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.296e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 10.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.913e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 10.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.780e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 10.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.316e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 10.0, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.707e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 3.162, 10.0, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.455e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.021e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.001e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.285e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.832e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.551e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.475e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.359e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.486e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.894e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.316, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.120e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.258e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.060e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.354e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.339e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.985e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 1.0, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.374e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.1, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.1, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.694e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.031e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.965e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.505e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.507e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 3.207e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.029e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.308e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 38 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.001e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.316, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.796e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.132e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.505e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.380e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.958e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.156e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 1.0, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.029e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 0.316, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.483e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.699e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.886e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 0.316, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.401e-02); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.597e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.373e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.064e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.772e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.132e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.905e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.738e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 37 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.526e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 16 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.699e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.346e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 2.876e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.984e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.775e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 1.0, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 39 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 1.0, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.168e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.912e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.716e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 1.0, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 5.834e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.421e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.515e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.268e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, Nonlinear solve failed to converge after 32 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.650e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.274e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.894e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 41 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.722e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 23 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.682e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.723e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 4.703e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.477e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.032e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 1.0, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 10.0, 3.162, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 3.162, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.405e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.586e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.122e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 3.162, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.231e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.1, 3162277660168379.5, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.744e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.1, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.561e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.1, 1.7782794100389228e+16, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.335e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.1, 1.7782794100389228e+16, 4.732, 0.8500, Nonlinear solve failed to converge after 22 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1.7782794100389228e+16, 9.173, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 8 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1e+17, 1.259, 0.8500, Nonlinear solve failed to converge after 29 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 14 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 5 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.1, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 27 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.316, 3162277660168379.5, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 7.499e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.316, 1.7782794100389228e+16, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.404e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.316, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.946e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.316, 1.7782794100389228e+16, 17.783, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 10.0, 10.0, 0.316, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.787e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 0.316, 1e+17, 2.441, 0.8500, Nonlinear solve failed to converge after 26 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.316, 1e+17, 4.732, 0.8500, Nonlinear solve failed to converge after 11 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.316, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 15 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 0.316, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 46 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 1.0, 1.7782794100389228e+16, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.142e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 1.0, 1.7782794100389228e+16, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.860e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 1.0, 1e+17, 1.259, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 6.307e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 1.0, 1e+17, 2.441, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.664e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 1.0, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.122e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 1.0, 1e+17, 9.173, 0.8500, Nonlinear solve failed to converge after 50 nonlinear iterations.
+Reason:
+   DIVERGED_MAX_IT
+153779.02140, 10.0, 10.0, 1.0, 1e+17, 17.783, 0.8500, Nonlinear solve failed to converge after 17 nonlinear iterations.
+Reason:
+   DIVERGED_LINE_SEARCH
+153779.02140, 10.0, 10.0, 3.162, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.105e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 3.162, 1e+17, 9.173, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.876e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 3.162, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.281e-01); consider increasing picard_max_it or setting picard_relax < 1.
+153779.02140, 10.0, 10.0, 10.0, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 8.118e-01); consider increasing picard_max_it or setting picard_relax < 1.

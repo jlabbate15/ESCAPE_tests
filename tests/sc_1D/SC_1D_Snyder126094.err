@@ -1,0 +1,12 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: The maximum number of mesh nodes is exceeded..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_inner, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'. (solver_sc.py@1746)
+RuntimeWarning: [sc scipy] the first step (Eq. 6, eq6_form='complete') has no usable solution for this case: A singular Jacobian encountered when solving the collocation system..  Eq. (6) is a positive-feedback amplifier and admits no profile reaching n_e(0) = ne_x0 when the inner-boundary gradient, the pedestal width, or the D_ped shape make the amplification exp(int C_A6 N dxi) too large.  Remedies: first_step='skip' (start the Eq. 7 Picard loop from the initial guess, which is all Saarelma et al. use Eq. 16 for), a shallower dne_dx_inner, or an inner boundary closer to the separatrix.  Falling back to first_step='skip'. (solver_sc.py@1746)
+RuntimeWarning: overflow encountered in multiply (solver_sc.py@1096)
+RuntimeWarning: overflow encountered in square (solver_sc.py@1096)
+RuntimeWarning: invalid value encountered in add (solver_sc.py@1096)
+RuntimeWarning: invalid value encountered in subtract (_bvp.py@40)
+RuntimeWarning: invalid value encountered in divide (_bvp.py@565)
+RuntimeWarning: invalid value encountered in divide (_bvp.py@566)
+RuntimeWarning: invalid value encountered in divide (_bvp.py@567)
+RuntimeWarning: overflow encountered in multiply (_bvp.py@312)

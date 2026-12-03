@@ -1,0 +1,6 @@
+alpha_crit, C_KBM, De_chie_etg, nFC_x0, ncx_x0_ratio, psi_N_inner, message
+156859.04500, 1.0, 10.0, 0.1, 1e+17, 4.732, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 1.338e-05); consider increasing picard_max_it or setting picard_relax < 1.
+156859.04500, 1.0, 10.0, 0.1, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.828e-01); consider increasing picard_max_it or setting picard_relax < 1.
+156859.04500, 10.0, 0.1, 0.1, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.196e-01); consider increasing picard_max_it or setting picard_relax < 1.
+156859.04500, 10.0, 1.0, 0.1, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.691e-01); consider increasing picard_max_it or setting picard_relax < 1.
+156859.04500, 10.0, 10.0, 0.1, 1e+17, 17.783, 0.8500, [picard] Picard loop did not converge in 50 iterations (last |dne|_rel = 9.826e-01); consider increasing picard_max_it or setting picard_relax < 1.

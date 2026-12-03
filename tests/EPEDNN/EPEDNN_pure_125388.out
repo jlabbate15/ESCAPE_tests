@@ -1,0 +1,1837 @@
+Job started on feynman at Wed Aug  5 05:49:17 PM EDT 2026
+Working directory: /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/EPEDNN
+Python: /mnt/codes/jal2351/venv/bin/python
+Python 3.10.12
+Equilibrium found without match
+Equilibrium found without match
+Equilibrium found without match
+Selected 302 g/OMFITnc file pairs:
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125729.03589
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125729_3.55_3.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125730.02445
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125730_2.4_2.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125731.02893
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125731_2.825_2.925_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125732.03508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125732_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125761.03760
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125761_3.73_3.83_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125787.03894
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125787_3.85_3.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128398.04295
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128398_4.25_4.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128413.04088
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128413_4.05_4.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128572.03809
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128572_3.75_3.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128578.03658
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128578_3.6_3.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131499.04439
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131499_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131711.03067
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131711_3.0_3.1_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131712.04009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131712_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131922.04192
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131922_4.125_4.225_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131923.03394
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131923_3.35_3.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131996.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131996_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131997.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131997_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131999.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131999_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132000.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132000_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132002.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132002_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132003.03021
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132003_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132006.03004
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132006_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132007.01288
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132007_1.25_1.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132009.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132009_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132010.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132010_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132011.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132011_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132013.02771
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132013_2.7_2.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132014.02721
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132014_2.65_2.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132016.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132016_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132018.02020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132018_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132019.01620
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132019_1.55_1.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132020.01965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132020_1.902_2.002_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133103.03535
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133103_3.505_3.605_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133137.03209
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133137_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133827.02995
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133827_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133831.03509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133831_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133836.03482
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133836_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133837.02009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133837_1.96_2.06_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133838.03068
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133838_3.0_3.1_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136047.03244
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136047_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136051.03292
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136051_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136055.03992
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136055_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136056.03531
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136056_3.5_3.6_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136057.03231
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136057_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136061.03270
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136061_3.225_3.325_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136062.03631
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136062_3.6_3.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136068.02481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136068_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136069.03401
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136069_3.35_3.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136070.03492
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136070_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136071.03631
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136071_3.6_3.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136073.03291
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136073_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136093.03491
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136093_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136186.03331
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136186_3.3_3.4_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136192.03131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136192_3.1_3.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136193.02593
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136193_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136194.03593
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136194_3.55_3.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136210.02131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136210_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136211.02093
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136211_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136212.02093
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136212_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136213.02131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136213_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136852.04027
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136852_3.955_4.055_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g137539.03579
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_137539_3.535_3.635_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138431.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138431_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138432.03744
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138432_3.7_3.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138433.03729
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138433_3.7_3.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138434.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138434_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138435.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138435_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142341.02000
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142341_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142342.03900
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142342_3.85_3.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142343.02110
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142343_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142347.02100
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142347_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142348.03300
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142348_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142349.02271
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142349_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144367.02489
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144367_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144368.04008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144368_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144374.02509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144374_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144376.02503
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144376_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144378.03347
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144378_3.3_3.4_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144380.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144380_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144382.02494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144382_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144383.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144383_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144384.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144384_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144385.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144385_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144388.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144388_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144389.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144389_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144515.02008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144515_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144522.02647
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144522_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144523.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144523_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144524.02708
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144524_2.65_2.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144525.02647
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144525_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144528.02608
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144528_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144529.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144529_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144977.03252
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144977_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144981.03000
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144981_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145125.03187
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145125_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145701.02166
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145701_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145702.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145702_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145703.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145703_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145704.02266
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145704_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145705.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145705_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145706.02266
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145706_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145707.02266
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145707_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145709.02100
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145709_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145711.02166
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145711_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145712.02166
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145712_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145713.02811
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145713_2.75_2.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145714.02411
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145714_2.35_2.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145715.02411
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145715_2.35_2.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145716.02109
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145716_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145717.02590
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145717_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145718.02566
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145718_2.5_2.6_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145720.02411
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145720_2.35_2.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145722.04466
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145722_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145724.04466
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145724_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145725.04466
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145725_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145726.03966
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145726_3.9_4.0_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145728.04108
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145728_4.05_4.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145729.04118
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145729_4.05_4.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145730.02490
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145730_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145733.02025
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145733_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g146821.03167
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_146821_3.095_3.195_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g147626.04611
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_147626_4.55_4.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g147634.04523
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_147634_4.455_4.555_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148773.04009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148773_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148774.04491
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148774_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148775.02649
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148775_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148776.02563
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148776_2.5_2.6_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148777.03423
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148777_3.35_3.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148782.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148782_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148783.04491
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148783_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148785.03012
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148785_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148786.03508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148786_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148787.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148787_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148788.05523
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148788_5.45_5.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148789.03508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148789_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148790.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148790_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148794.03450
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148794_3.4_3.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148797.04506
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148797_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g149220.04207
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_149220_4.15_4.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g150672.02905
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_150672_2.85_2.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153132.02461
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153132_2.4_2.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153140.04738
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153140_4.7_4.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153143.03518
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153143_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153147.05221
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153147_5.15_5.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153149.04980
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153149_4.95_5.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153150.04605
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153150_4.55_4.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153151.05521
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153151_5.45_5.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153152.02444
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153152_2.4_2.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153153.03780
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153153_3.75_3.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153646.04216
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153646_4.15_4.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153648.04046
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153648_4.0_4.1_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153697.04072
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153697_4.001_4.101_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154549.02654
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154549_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154554.02609
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154554_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154555.03509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154555_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154556.03510
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154556_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154557.03510
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154557_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154559.02632
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154559_2.57_2.67_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154561.03010
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154561_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154578.02563
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154578_2.51_2.61_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g157275.03312
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_157275_3.26_3.36_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159555.02981
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159555_2.94_3.04_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159565.02269
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159565_2.21_2.31_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159592.02509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159592_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g160363.04005
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_160363_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g160365.03545
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_160365_3.5_3.6_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g160715.03505
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_160715_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g160717.03520
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_160717_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g161285.03369
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_161285_3.31_3.41_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g161298.02657
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_161298_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g161300.02589
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_161300_2.53_2.63_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g161301.02668
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_161301_2.605_2.705_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g166612.02735
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_166612_2.703_2.803_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171305.02281
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171305_2.215_2.315_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171322.02252
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171322_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171323.02293
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171323_2.22_2.32_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171602.02363
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171602_2.3_2.4_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171608.03099
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171608_3.05_3.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171610.01994
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171610_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.02445
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_2.4_2.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174080.03505
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174080_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174082.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174082_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174083.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174083_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174084.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174084_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174086.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174086_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174088.03505
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174088_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174089.03506
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174089_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174091.03505
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174091_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174092.03500
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174092_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174095.03506
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174095_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174145.02248
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174145_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174146.02257
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174146_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174154.03148
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174154_3.1_3.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174780.02217
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174780_2.15_2.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174783.02117
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174783_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179208.03520
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179208_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179210.03005
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179210_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179211.03520
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179211_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179212.02020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179212_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179214.01994
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179214_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179216.02594
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179216_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179608.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179608_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179609.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179609_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179610.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179610_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179611.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179611_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179613.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179613_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179614.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179614_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179615.03494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179615_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179616.02499
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179616_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179618.04499
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179618_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179619.02520
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179619_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179620.03498
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179620_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179621.03498
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179621_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179622.03498
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179622_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132014.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132014_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136210.03231
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136210_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136211.03831
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136211_3.8_3.9_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136212.03793
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136212_3.75_3.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136213.03693
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136213_3.65_3.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142341.03210
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142341_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142343.03805
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142343_3.75_3.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142347.04600
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142347_4.55_4.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142349.03910
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142349_3.85_3.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144367.03965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144367_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144374.03965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144374_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144376.04003
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144376_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144380.04008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144380_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144384.03965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144384_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144385.03965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144385_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144389.03965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144389_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144515.04108
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144515_4.05_4.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144522.03609
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144522_3.55_3.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144523.03708
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144523_3.65_3.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144524.03967
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144524_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144525.04008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144525_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144529.04008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144529_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144977.04272
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144977_4.22_4.32_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145701.03109
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145701_3.05_3.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145702.04646
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145702_4.6_4.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145703.04509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145703_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145704.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145704_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145705.04509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145705_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145706.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145706_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145707.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145707_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145709.03311
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145709_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145711.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145711_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145712.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145712_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145714.04447
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145714_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145715.04447
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145715_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145717.04452
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145717_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145720.04466
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145720_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145724.05308
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145724_5.25_5.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145725.05308
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145725_5.25_5.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145728.05308
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145728_5.25_5.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145730.04409
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145730_4.35_4.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148775.05116
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148775_5.05_5.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g148777.04752
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_148777_4.7_4.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g150672.04005
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_150672_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153132.03806
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153132_3.75_3.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153152.04305
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153152_4.25_4.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154549.03516
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154549_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g154554.03516
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_154554_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159565.02970
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159565_2.9_3.0_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159592.02709
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159592_2.65_2.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g160717.03605
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_160717_3.575_3.675_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g161300.02886
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_161300_2.825_2.925_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171323.03410
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171323_3.35_3.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171608.05094
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171608_5.05_5.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171610.03194
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171610_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.03021
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174145.04789
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174145_4.74_4.84_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174780.03217
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174780_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174783.02499
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174783_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179619.04499
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179619_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179620.04499
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179620_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g179621.04499
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_179621_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145704.04509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145704_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145706.04509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145706_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145707.04502
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145707_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145709.04447
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145709_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145711.04447
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145711_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145712.04447
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145712_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145714.05146
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145714_5.1_5.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145715.05146
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145715_5.1_5.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145717.05150
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145717_5.1_5.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145720.05308
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145720_5.25_5.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145730.05311
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145730_5.25_5.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g153132.03850
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_153132_3.8_3.9_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159565.03521
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159565_3.475_3.575_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159592.02909
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159592_2.85_2.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g160717.04215
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_160717_4.15_4.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171610.03994
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171610_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.04221
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_4.16_4.26_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174783.02817
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174783_2.75_2.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159592.03009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159592_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g171610.04194
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_171610_4.15_4.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.04321
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_4.25_4.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g174783.03993
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_174783_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g159592.03170
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_159592_3.1_3.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.04521
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_4.45_4.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.04621
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_4.55_4.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g173552.05021
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_173552_4.95_5.05_.cdf
+Setting up EPEDNN...
+bt: [-1.94430736]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.0907237]
+Setting up EPEDNN...
+bt: [-1.93980469]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.88924784]
+Setting up EPEDNN...
+bt: [-1.93765167]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.01866767]
+No p_ion found in /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125732_3.45_3.55_.cdf. Available keys: ['amin_midplane', 'amin_midplane_err', 'Bpol_midplane', 'Bpol_midplane_err', 'dlog_ne_dpsin', 'dlog_ne_dpsin_err', 'dlog_Te_dpsin', 'dlog_Te_dpsin_err', 'dPsiN_dR_midplane', 'dPsiN_dR_midplane_err', 'n_e', 'n_e_err', 'psi_axis', 'psi_n', 'psi_sep', 'q', 'q_err', 'rho_tor', 'rho_tor_err', 'Rmaj_midplane', 'Rmaj_midplane_err', 'T_e', 'T_e_err', 'time']
+Using pe = ne*Te*e as p_ion
+Setting up EPEDNN...
+bt: [-1.93990099]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.1548086]
+Setting up EPEDNN...
+bt: [-2.04291176]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19258597]
+Setting up EPEDNN...
+bt: [-1.99467518]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.02288073]
+Setting up EPEDNN...
+bt: [-1.60036462]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.73383636]
+Setting up EPEDNN...
+bt: [-1.5496335]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.07581038]
+Setting up EPEDNN...
+bt: [-1.61411503]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.29449962]
+No p_ion found in /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128578_3.6_3.7_.cdf. Available keys: ['amin_midplane', 'amin_midplane_err', 'Bpol_midplane', 'Bpol_midplane_err', 'dlog_ne_dpsin', 'dlog_ne_dpsin_err', 'dlog_Te_dpsin', 'dlog_Te_dpsin_err', 'dPsiN_dR_midplane', 'dPsiN_dR_midplane_err', 'n_e', 'n_e_err', 'psi_axis', 'psi_n', 'psi_sep', 'q', 'q_err', 'rho_tor', 'rho_tor_err', 'Rmaj_midplane', 'Rmaj_midplane_err', 'T_e', 'T_e_err', 'time']
+Using pe = ne*Te*e as p_ion
+Setting up EPEDNN...
+bt: [-1.78618007]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.77953815]
+Setting up EPEDNN...
+bt: [-1.88154319]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.22479161]
+Setting up EPEDNN...
+bt: [-1.84895013]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.11826768]
+Setting up EPEDNN...
+bt: [-1.85219015]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.33669433]
+Setting up EPEDNN...
+bt: [-1.95527349]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.20535445]
+Setting up EPEDNN...
+bt: [-1.95752593]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.32720844]
+Setting up EPEDNN...
+bt: [-2.02579835]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.60333199]
+Setting up EPEDNN...
+bt: [-2.05482811]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.90423566]
+Setting up EPEDNN...
+bt: [-2.05130563]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.88395355]
+Setting up EPEDNN...
+bt: [-1.96067868]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19358193]
+Setting up EPEDNN...
+bt: [-1.90144681]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.13458374]
+Setting up EPEDNN...
+bt: [-1.58817982]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.17568838]
+Setting up EPEDNN...
+bt: [-1.15318052]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.73303135]
+Setting up EPEDNN...
+bt: [-0.70220155]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.09790327]
+Setting up EPEDNN...
+bt: [-2.00937309]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.88369654]
+Setting up EPEDNN...
+bt: [-2.0022941]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.87901554]
+  25/302  last=132010.03020  psiN_ped=0.9326  zeff=1.868  p_h=11.45 kPa
+Setting up EPEDNN...
+bt: [-2.02666065]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.71187489]
+Setting up EPEDNN...
+bt: [-1.99446118]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.8421847]
+Setting up EPEDNN...
+bt: [-1.94678944]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.16735948]
+Setting up EPEDNN...
+bt: [-2.00306718]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.14073488]
+Setting up EPEDNN...
+bt: [-1.91533798]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.66145158]
+Setting up EPEDNN...
+bt: [-1.55494915]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.36329641]
+Setting up EPEDNN...
+bt: [-1.10533504]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.13681763]
+Setting up EPEDNN...
+bt: [-1.55868718]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [3.30744054]
+Setting up EPEDNN...
+bt: [-1.86024768]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.4770443]
+Setting up EPEDNN...
+bt: [-1.90545638]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.58450309]
+Setting up EPEDNN...
+bt: [-1.8851021]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.63024839]
+Setting up EPEDNN...
+bt: [-2.04956494]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.28360454]
+Setting up EPEDNN...
+bt: [-2.03741923]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.4996365]
+Setting up EPEDNN...
+bt: [-2.02403446]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.48589792]
+Setting up EPEDNN...
+bt: [-2.08506931]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.28588201]
+Setting up EPEDNN...
+bt: [-2.06541637]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.33185654]
+Setting up EPEDNN...
+bt: [-1.31935654]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.38931631]
+Setting up EPEDNN...
+bt: [-1.29420862]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.67786905]
+Setting up EPEDNN...
+bt: [-1.29122553]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.95797675]
+Setting up EPEDNN...
+bt: [-1.31592051]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.22858167]
+Setting up EPEDNN...
+bt: [-1.30580442]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.63884717]
+Setting up EPEDNN...
+bt: [-0.93951752]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.56234289]
+Setting up EPEDNN...
+bt: [-0.97078348]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.33976941]
+Setting up EPEDNN...
+bt: [-0.96690358]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.39282942]
+Setting up EPEDNN...
+bt: [-1.32396917]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.67595875]
+  50/302  last=136071.03631  psiN_ped=0.9331  zeff=1.631  p_h=4.48 kPa
+Setting up EPEDNN...
+bt: [-2.0537078]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.5083102]
+Setting up EPEDNN...
+bt: [-2.07192924]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.6523461]
+Setting up EPEDNN...
+bt: [-1.84546004]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.20332931]
+Setting up EPEDNN...
+bt: [-1.83065929]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.98055426]
+Setting up EPEDNN...
+bt: [-1.86685323]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.73787335]
+Setting up EPEDNN...
+bt: [-1.85177668]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.97855929]
+Setting up EPEDNN...
+bt: [-1.94773068]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.95014321]
+Setting up EPEDNN...
+bt: [-1.95474227]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.17166059]
+Setting up EPEDNN...
+bt: [-1.95981944]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19767526]
+Setting up EPEDNN...
+bt: [-1.96182969]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.14276664]
+Setting up EPEDNN...
+bt: [-1.8728605]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.01777203]
+Setting up EPEDNN...
+bt: [-1.83299373]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.63172829]
+Setting up EPEDNN...
+bt: [-2.09578015]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.62475936]
+Setting up EPEDNN...
+bt: [-2.02911575]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.76050972]
+Setting up EPEDNN...
+bt: [-2.04075193]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.70599332]
+Setting up EPEDNN...
+bt: [-2.04196142]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.74812573]
+Setting up EPEDNN...
+bt: [-2.04546308]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.66383963]
+Setting up EPEDNN...
+bt: [-1.68114891]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.58546114]
+Setting up EPEDNN...
+bt: [-1.58724454]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.78414587]
+Setting up EPEDNN...
+bt: [-1.68365786]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.9101241]
+Setting up EPEDNN...
+bt: [-1.68490839]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.61104081]
+Setting up EPEDNN...
+bt: [-1.58789773]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.66856809]
+Setting up EPEDNN...
+bt: [-1.67114276]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.72290941]
+Setting up EPEDNN...
+bt: [-1.82098821]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.43449575]
+Setting up EPEDNN...
+bt: [-1.97433926]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.86571008]
+  75/302  last=144368.04008  psiN_ped=0.9375  zeff=1.640  p_h=7.96 kPa
+Setting up EPEDNN...
+bt: [-2.04078638]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.46590238]
+Setting up EPEDNN...
+bt: [-2.02060524]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.39766793]
+Setting up EPEDNN...
+bt: [-2.0292843]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.00348475]
+Setting up EPEDNN...
+bt: [-2.06460788]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.4072851]
+Setting up EPEDNN...
+bt: [-2.02264856]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.39361363]
+Setting up EPEDNN...
+bt: [-1.9952848]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.17353052]
+Setting up EPEDNN...
+bt: [-1.97003838]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.16156293]
+Setting up EPEDNN...
+bt: [-1.94339248]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.18749119]
+Setting up EPEDNN...
+bt: [-1.59632039]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.65604859]
+Setting up EPEDNN...
+bt: [-1.7372682]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.4460663]
+Setting up EPEDNN...
+bt: [-1.22252494]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.56811655]
+Setting up EPEDNN...
+bt: [-2.06243612]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.60879703]
+Setting up EPEDNN...
+bt: [-2.06556989]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.58170055]
+Setting up EPEDNN...
+bt: [-2.13568898]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.36457782]
+Setting up EPEDNN...
+bt: [-2.10513985]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.44347905]
+Setting up EPEDNN...
+bt: [-1.98244312]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.30024827]
+Setting up EPEDNN...
+bt: [-2.017533]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.06342487]
+Setting up EPEDNN...
+bt: [-2.07374919]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.49324085]
+Setting up EPEDNN...
+bt: [-2.23137882]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.21027173]
+Setting up EPEDNN...
+bt: [-1.76840377]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.84783734]
+Setting up EPEDNN...
+bt: [-1.6633264]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.11202754]
+Setting up EPEDNN...
+bt: [-1.65950475]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.18493382]
+Setting up EPEDNN...
+bt: [-1.66749474]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.11992533]
+Setting up EPEDNN...
+bt: [-1.67032111]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.0821193]
+Setting up EPEDNN...
+bt: [-1.69633659]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.02504822]
+  100/302  last=145705.03309  psiN_ped=0.9723  zeff=1.597  p_h=6.05 kPa
+Setting up EPEDNN...
+bt: [-1.66670041]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.05352827]
+Setting up EPEDNN...
+bt: [-1.63797703]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.96104752]
+Setting up EPEDNN...
+bt: [-1.64982234]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.97186276]
+Setting up EPEDNN...
+bt: [-1.64388035]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.01374072]
+Setting up EPEDNN...
+bt: [-1.64701559]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.96017706]
+Setting up EPEDNN...
+bt: [-1.66090052]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.94506465]
+Setting up EPEDNN...
+bt: [-1.65890019]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.04757766]
+Setting up EPEDNN...
+bt: [-1.65518466]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.98509354]
+Setting up EPEDNN...
+bt: [-1.65118702]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.91912697]
+Setting up EPEDNN...
+bt: [-1.64164069]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.9865308]
+Setting up EPEDNN...
+bt: [-1.63896545]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.07934725]
+Setting up EPEDNN...
+bt: [-1.66965535]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.87001651]
+Setting up EPEDNN...
+bt: [-1.68699156]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.85779749]
+Setting up EPEDNN...
+bt: [-1.67536548]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.83067072]
+Setting up EPEDNN...
+bt: [-1.64060818]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.71350472]
+Setting up EPEDNN...
+bt: [-1.64805133]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.54911331]
+Setting up EPEDNN...
+bt: [-1.64594663]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.57885038]
+Setting up EPEDNN...
+bt: [-1.64023542]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.56761752]
+Setting up EPEDNN...
+bt: [-1.63969838]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.57682531]
+Setting up EPEDNN...
+bt: [-1.66839613]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.13149431]
+Setting up EPEDNN...
+bt: [1.60354749]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.24588787]
+Setting up EPEDNN...
+bt: [1.57652909]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.65075271]
+Setting up EPEDNN...
+bt: [1.50292627]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.84025058]
+Setting up EPEDNN...
+bt: [-1.55938034]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.55963183]
+Setting up EPEDNN...
+bt: [-1.56798706]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.63726996]
+  125/302  last=148774.04491  psiN_ped=0.9495  zeff=1.693  p_h=11.36 kPa
+Setting up EPEDNN...
+bt: [-1.58430123]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.4496347]
+Setting up EPEDNN...
+bt: [-1.60273676]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.26725651]
+Setting up EPEDNN...
+bt: [-1.58131829]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.56894109]
+Setting up EPEDNN...
+bt: [-1.57511645]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.63749355]
+Setting up EPEDNN...
+bt: [-1.56659008]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.73966825]
+Setting up EPEDNN...
+bt: [-1.57055994]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.61227253]
+Setting up EPEDNN...
+bt: [-1.54743998]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.63850706]
+Setting up EPEDNN...
+bt: [-1.5645263]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.60876492]
+Setting up EPEDNN...
+bt: [-1.54290634]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.57350306]
+Setting up EPEDNN...
+bt: [-1.56040881]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.66888585]
+Setting up EPEDNN...
+bt: [-1.56905176]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.65346015]
+Setting up EPEDNN...
+bt: [-1.56182523]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.71855959]
+Setting up EPEDNN...
+bt: [-1.57624438]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.48642241]
+Setting up EPEDNN...
+bt: [-1.75651244]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.29776111]
+Setting up EPEDNN...
+bt: [-1.99272206]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.33331876]
+Setting up EPEDNN...
+bt: [-1.76346447]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.7986287]
+Setting up EPEDNN...
+bt: [-1.80227189]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.84154397]
+Setting up EPEDNN...
+bt: [-1.79318093]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.74421024]
+Setting up EPEDNN...
+bt: [-1.80010102]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.82838237]
+Setting up EPEDNN...
+bt: [-1.80039527]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.68098899]
+Setting up EPEDNN...
+bt: [-1.78646401]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.70349045]
+Setting up EPEDNN...
+bt: [-1.75954847]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.6140895]
+Setting up EPEDNN...
+bt: [-1.75525626]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.82454875]
+Setting up EPEDNN...
+bt: [-1.73945716]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.66232156]
+Setting up EPEDNN...
+bt: [1.72853402]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.22996951]
+  150/302  last=153646.04216  psiN_ped=0.8998  zeff=1.720  p_h=7.75 kPa
+Setting up EPEDNN...
+bt: [1.71189372]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.40017651]
+Setting up EPEDNN...
+bt: [1.71290692]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.95003018]
+Setting up EPEDNN...
+bt: [-1.98323328]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.86340058]
+Setting up EPEDNN...
+bt: [-1.97269293]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.84443877]
+Setting up EPEDNN...
+bt: [-2.03409265]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.22657717]
+Setting up EPEDNN...
+bt: [-2.02558502]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.1845074]
+Setting up EPEDNN...
+bt: [-2.02686562]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19023253]
+Setting up EPEDNN...
+bt: [-1.95759661]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.96718767]
+Setting up EPEDNN...
+bt: [-2.01881996]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.53353488]
+Setting up EPEDNN...
+bt: [-1.89278282]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.53538102]
+Setting up EPEDNN...
+bt: [-2.01157897]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.40532933]
+Setting up EPEDNN...
+bt: [-1.43702176]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.3256534]
+Setting up EPEDNN...
+bt: [-1.48969258]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.99206535]
+Setting up EPEDNN...
+bt: [-1.45580208]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.22032462]
+Setting up EPEDNN...
+bt: [1.76458946]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.73864393]
+Setting up EPEDNN...
+bt: [1.75794121]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.6380605]
+Setting up EPEDNN...
+bt: [1.70522139]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.28336936]
+Setting up EPEDNN...
+bt: [1.6684995]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.74400308]
+Setting up EPEDNN...
+bt: [-1.45144005]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.60827345]
+Setting up EPEDNN...
+bt: [-1.49492652]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.08646134]
+Setting up EPEDNN...
+bt: [-1.50819756]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.90183459]
+Setting up EPEDNN...
+bt: [-1.5062837]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.68618068]
+Setting up EPEDNN...
+bt: [-1.97063031]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.01164344]
+Setting up EPEDNN...
+bt: [-2.06852907]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [3.06291391]
+Setting up EPEDNN...
+bt: [-2.0863724]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.78616971]
+  175/302  last=171322.02252  psiN_ped=0.9466  zeff=2.095  p_h=18.00 kPa
+Setting up EPEDNN...
+bt: [-2.10318517]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.73765538]
+Setting up EPEDNN...
+bt: [1.97084238]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.20136422]
+Setting up EPEDNN...
+bt: [1.97864548]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.25205427]
+Setting up EPEDNN...
+bt: [1.95832383]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19415565]
+Setting up EPEDNN...
+bt: [-1.9489803]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.2862375]
+Setting up EPEDNN...
+bt: [1.98899446]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.78121026]
+Setting up EPEDNN...
+bt: [1.94278878]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.48974632]
+Setting up EPEDNN...
+bt: [1.93803571]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.6835974]
+Setting up EPEDNN...
+bt: [1.9353734]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.53887848]
+Setting up EPEDNN...
+bt: [1.93088975]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.67726752]
+Setting up EPEDNN...
+bt: [1.98600311]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.53480813]
+Setting up EPEDNN...
+bt: [1.98052894]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.62525906]
+Setting up EPEDNN...
+bt: [1.98571613]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.44956479]
+Setting up EPEDNN...
+bt: [1.9284993]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.57856079]
+Setting up EPEDNN...
+bt: [1.99082337]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.90808328]
+Setting up EPEDNN...
+bt: [1.69570185]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.13140897]
+Setting up EPEDNN...
+bt: [1.71184116]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.3232055]
+Setting up EPEDNN...
+bt: [1.70676981]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.37490087]
+Setting up EPEDNN...
+bt: [-2.04774636]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.45735271]
+Setting up EPEDNN...
+bt: [-2.04424683]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.49041462]
+Setting up EPEDNN...
+bt: [-2.09070218]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.36567304]
+Setting up EPEDNN...
+bt: [-2.10941757]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.84567806]
+Setting up EPEDNN...
+bt: [-2.12651413]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.70677332]
+Setting up EPEDNN...
+bt: [-2.03197985]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.00845998]
+Setting up EPEDNN...
+bt: [-1.93073925]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.23908632]
+  200/302  last=179214.01994  psiN_ped=0.9344  zeff=2.205  p_h=11.84 kPa
+Setting up EPEDNN...
+bt: [-1.96861698]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.33174464]
+Setting up EPEDNN...
+bt: [1.91638874]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.61951384]
+Setting up EPEDNN...
+bt: [1.92622827]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.66034949]
+Setting up EPEDNN...
+bt: [1.92262048]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.67695815]
+Setting up EPEDNN...
+bt: [1.92683644]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.71506153]
+Setting up EPEDNN...
+bt: [1.92818636]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.68006246]
+Setting up EPEDNN...
+bt: [1.92668704]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.60546573]
+Setting up EPEDNN...
+bt: [1.93787266]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.61824323]
+Setting up EPEDNN...
+bt: [1.93342872]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.68901762]
+Setting up EPEDNN...
+bt: [1.94256175]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.52612982]
+Setting up EPEDNN...
+bt: [1.99827029]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.45748979]
+Setting up EPEDNN...
+bt: [1.97057175]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.62240512]
+Setting up EPEDNN...
+bt: [1.96928235]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.44722465]
+Setting up EPEDNN...
+bt: [1.94385383]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.59450483]
+Setting up EPEDNN...
+bt: [-1.92319908]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.08756165]
+Setting up EPEDNN...
+bt: [-1.8428076]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.02869486]
+Setting up EPEDNN...
+bt: [-1.84590484]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.37344163]
+Setting up EPEDNN...
+bt: [-1.85515883]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [3.06506505]
+Setting up EPEDNN...
+bt: [-1.84483312]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.1912878]
+Setting up EPEDNN...
+bt: [-1.55552463]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [3.17127324]
+Setting up EPEDNN...
+bt: [-1.60507544]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.68771173]
+Setting up EPEDNN...
+bt: [-1.59030685]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.88854766]
+Setting up EPEDNN...
+bt: [-1.56415673]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.87576242]
+Setting up EPEDNN...
+bt: [-1.78283778]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.11919726]
+Setting up EPEDNN...
+bt: [-1.93399328]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.06286782]
+  225/302  last=144374.03965  psiN_ped=0.8905  zeff=1.573  p_h=7.40 kPa
+Setting up EPEDNN...
+bt: [-1.96789087]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.89796712]
+Setting up EPEDNN...
+bt: [-2.04779948]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.53313033]
+Setting up EPEDNN...
+bt: [-1.93797115]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.43517746]
+Setting up EPEDNN...
+bt: [-1.90711867]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.95271262]
+Setting up EPEDNN...
+bt: [-1.71677931]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.52715111]
+Setting up EPEDNN...
+bt: [-1.22603736]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.69108503]
+Setting up EPEDNN...
+bt: [-2.06500324]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.91589855]
+Setting up EPEDNN...
+bt: [-2.06008594]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.86956791]
+Setting up EPEDNN...
+bt: [-2.06317707]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.02013706]
+Setting up EPEDNN...
+bt: [-2.0280735]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.02834828]
+Setting up EPEDNN...
+bt: [-1.92715374]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.5261428]
+Setting up EPEDNN...
+bt: [-2.08152105]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.31332386]
+Setting up EPEDNN...
+bt: [-1.64645874]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.12571208]
+Setting up EPEDNN...
+bt: [-1.65315819]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.29728844]
+Setting up EPEDNN...
+bt: [-1.66350404]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.25029595]
+Setting up EPEDNN...
+bt: [-1.66610999]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.10833034]
+Setting up EPEDNN...
+bt: [-1.69219936]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.60197171]
+Setting up EPEDNN...
+bt: [-1.67123157]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.03123093]
+Setting up EPEDNN...
+bt: [-1.63675508]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.17016269]
+Setting up EPEDNN...
+bt: [-1.63550691]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.11358712]
+Setting up EPEDNN...
+bt: [-1.62644517]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.20370145]
+Setting up EPEDNN...
+bt: [-1.62799196]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.2775207]
+Setting up EPEDNN...
+bt: [-1.62780156]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.3381177]
+Setting up EPEDNN...
+bt: [-1.62791464]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.27996292]
+Setting up EPEDNN...
+bt: [-1.60830301]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.18677096]
+  250/302  last=145717.04452  psiN_ped=0.9368  zeff=1.606  p_h=5.66 kPa
+Setting up EPEDNN...
+bt: [-1.66491175]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.92747509]
+Setting up EPEDNN...
+bt: [-1.70072378]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.06116686]
+Setting up EPEDNN...
+bt: [-1.65212114]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.7637922]
+Setting up EPEDNN...
+bt: [-1.63750166]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.69451784]
+Setting up EPEDNN...
+bt: [-1.61641414]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.79159039]
+Setting up EPEDNN...
+bt: [-1.5584086]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.70706778]
+Setting up EPEDNN...
+bt: [-1.57492947]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.74789806]
+Setting up EPEDNN...
+bt: [-1.99506259]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.32285776]
+Setting up EPEDNN...
+bt: [-1.77009015]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.54676523]
+Setting up EPEDNN...
+bt: [-1.73951615]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.66334973]
+Setting up EPEDNN...
+bt: [-1.92849115]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.76909762]
+Setting up EPEDNN...
+bt: [-1.98492495]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.33926179]
+Setting up EPEDNN...
+bt: [-1.44622308]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.59266481]
+Setting up EPEDNN...
+bt: [-1.45307169]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.44588285]
+Setting up EPEDNN...
+bt: [1.67225579]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.73005289]
+Setting up EPEDNN...
+bt: [-1.49945783]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.98905262]
+Setting up EPEDNN...
+bt: [-2.08815976]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.29294452]
+Setting up EPEDNN...
+bt: [1.96563399]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.27532859]
+Setting up EPEDNN...
+bt: [1.96002956]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.25505811]
+Setting up EPEDNN...
+bt: [-1.96974044]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.17868343]
+Setting up EPEDNN...
+bt: [1.71698144]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.75732212]
+Setting up EPEDNN...
+bt: [-2.1448619]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.09338214]
+Setting up EPEDNN...
+bt: [-2.13665214]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.22579085]
+Setting up EPEDNN...
+bt: [1.94895679]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.72873592]
+Setting up EPEDNN...
+bt: [1.966788]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.61254576]
+  275/302  last=179620.04499  psiN_ped=0.9460  zeff=1.795  p_h=9.23 kPa
+Setting up EPEDNN...
+bt: [1.98277432]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.41029924]
+Setting up EPEDNN...
+bt: [-1.65970297]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.17844337]
+Setting up EPEDNN...
+bt: [-1.67288008]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.01443895]
+Setting up EPEDNN...
+bt: [-1.62976322]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.37094039]
+Setting up EPEDNN...
+bt: [-1.62395375]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.34039265]
+Setting up EPEDNN...
+bt: [-1.59534364]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.41765507]
+Setting up EPEDNN...
+bt: [-1.61819324]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.53460197]
+Setting up EPEDNN...
+bt: [-1.64043614]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.17075827]
+Setting up EPEDNN...
+bt: [-1.64858206]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.15562037]
+Setting up EPEDNN...
+bt: [-1.64886989]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.1193118]
+Setting up EPEDNN...
+bt: [-1.67645033]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.94726016]
+Setting up EPEDNN...
+bt: [-1.61677807]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [0.72900671]
+Setting up EPEDNN...
+bt: [-1.77150944]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.54719254]
+Setting up EPEDNN...
+bt: [-1.47399994]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.0658093]
+Setting up EPEDNN...
+bt: [-1.44796081]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.52198462]
+Setting up EPEDNN...
+bt: [1.73999251]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.48220775]
+Setting up EPEDNN...
+bt: [1.9652076]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.34621135]
+Setting up EPEDNN...
+bt: [-1.97377107]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.12538125]
+Setting up EPEDNN...
+bt: [-2.1304085]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.2092449]
+Setting up EPEDNN...
+bt: [-1.4508233]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.5351354]
+Setting up EPEDNN...
+bt: [1.96514287]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.33016246]
+Setting up EPEDNN...
+bt: [-1.9743362]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19888389]
+Setting up EPEDNN...
+bt: [-2.12742985]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.30739104]
+Setting up EPEDNN...
+bt: [-1.46104999]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [2.49598039]
+Setting up EPEDNN...
+bt: [-1.97466565]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.19315782]
+  300/302  last=173552.04521  psiN_ped=0.9693  zeff=1.761  p_h=9.91 kPa
+Setting up EPEDNN...
+bt: [-1.97183571]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.23890861]
+Setting up EPEDNN...
+bt: [-1.9734345]
+Warning: Most functionalities require x_ne to be provided if ne_ped is provided
+betan: [1.27650305]
+Job finished at Wed Aug  5 06:03:00 PM EDT 2026

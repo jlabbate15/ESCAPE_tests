@@ -1,0 +1,146 @@
+Authorization required, but no authorization protocol specified
+Authorization required, but no authorization protocol specified
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4751364355 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.7022015499031437 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9395175229813809 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.9707834751710819 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on bt=0.966903579130051 is below bound of 1.0089999437332153
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4455752624999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4961596979999998 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on betan=5.165722620134471 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.2003092178987504 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.260041464538747 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.341343038188686 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.615456350746464 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.474205335948246 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.521236367233134 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=6.652959391818455 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4475550875 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.449458218 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4354920660000001 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on kappa=1.0446301753272969 is below bound of 1.1380000114440918
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on r=1.4660610255 is below bound of 1.5
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:84
+┌ Warning: Extrapolation warning on betan=6.259631778819009 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.876381740012168 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.844145563158761 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86
+┌ Warning: Extrapolation warning on betan=5.948822941241003 is above bound of 4.7829999923706055
+└ @ EPEDNN ~/software/saarelma-conner-ped/dependencies/EPEDNN.jl/src/EPEDNN.jl:86

@@ -1,0 +1,2215 @@
+Job started on feynman at Thu Aug  6 09:43:26 AM EDT 2026
+Working directory: /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database
+Python: /mnt/codes/jal2351/venv/bin/python
+Python 3.10.12
+Number of equilibria requested: 100
+Equilibrium found without match
+Equilibrium found without match
+Equilibrium found without match
+Selected 100 g/OMFITnc file pairs:
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125729.03589
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125729_3.55_3.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125730.02445
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125730_2.4_2.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125731.02893
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125731_2.825_2.925_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125732.03508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125732_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125761.03760
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125761_3.73_3.83_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125787.03894
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125787_3.85_3.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128398.04295
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128398_4.25_4.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128413.04088
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128413_4.05_4.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128572.03809
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128572_3.75_3.85_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128578.03658
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128578_3.6_3.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131499.04439
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131499_4.4_4.5_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131711.03067
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131711_3.0_3.1_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131712.04009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131712_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131922.04192
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131922_4.125_4.225_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131923.03394
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131923_3.35_3.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131996.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131996_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131997.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131997_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131999.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131999_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132000.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132000_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132002.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132002_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132003.03021
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132003_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132006.03004
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132006_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132007.01288
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132007_1.25_1.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132009.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132009_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132010.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132010_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132011.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132011_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132013.02771
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132013_2.7_2.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132014.02721
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132014_2.65_2.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132016.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132016_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132018.02020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132018_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132019.01620
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132019_1.55_1.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132020.01965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132020_1.902_2.002_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133103.03535
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133103_3.505_3.605_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133137.03209
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133137_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133827.02995
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133827_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133831.03509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133831_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133836.03482
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133836_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133837.02009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133837_1.96_2.06_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133838.03068
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133838_3.0_3.1_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136047.03244
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136047_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136051.03292
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136051_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136055.03992
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136055_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136056.03531
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136056_3.5_3.6_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136057.03231
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136057_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136061.03270
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136061_3.225_3.325_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136062.03631
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136062_3.6_3.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136068.02481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136068_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136069.03401
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136069_3.35_3.45_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136070.03492
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136070_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136071.03631
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136071_3.6_3.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136073.03291
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136073_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136093.03491
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136093_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136186.03331
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136186_3.3_3.4_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136192.03131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136192_3.1_3.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136193.02593
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136193_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136194.03593
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136194_3.55_3.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136210.02131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136210_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136211.02093
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136211_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136212.02093
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136212_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136213.02131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136213_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136852.04027
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136852_3.955_4.055_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g137539.03579
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_137539_3.535_3.635_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138431.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138431_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138432.03744
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138432_3.7_3.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138433.03729
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138433_3.7_3.8_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138434.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138434_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138435.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138435_3.45_3.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142341.02000
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142341_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142342.03900
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142342_3.85_3.95_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142343.02110
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142343_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142347.02100
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142347_2.05_2.15_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142348.03300
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142348_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142349.02271
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142349_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144367.02489
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144367_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144368.04008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144368_3.95_4.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144374.02509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144374_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144376.02503
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144376_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144378.03347
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144378_3.3_3.4_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144380.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144380_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144382.02494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144382_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144383.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144383_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144384.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144384_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144385.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144385_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144388.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144388_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144389.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144389_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144515.02008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144515_1.95_2.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144522.02647
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144522_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144523.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144523_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144524.02708
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144524_2.65_2.75_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144525.02647
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144525_2.6_2.7_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144528.02608
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144528_2.55_2.65_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144529.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144529_2.45_2.55_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144977.03252
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144977_3.2_3.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144981.03000
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144981_2.95_3.05_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145125.03187
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145125_3.15_3.25_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145701.02166
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145701_2.1_2.2_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145702.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145702_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145703.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145703_3.25_3.35_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145704.02266
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145704_2.2_2.3_.cdf
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145705.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145705_3.25_3.35_.cdf
+Scanning 100 equilibria × 243 free-parameter combinations.
+
+=== Equilibrium 1/100: 125729.03589 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125729.03589
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125729_3.55_3.65_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=16, fail=4)
+  40/243  (ok=34, fail=6)
+  60/243  (ok=53, fail=7)
+  80/243  (ok=73, fail=7)
+  100/243  (ok=89, fail=11)
+  120/243  (ok=104, fail=16)
+  140/243  (ok=123, fail=17)
+  160/243  (ok=139, fail=21)
+  180/243  (ok=150, fail=30)
+  200/243  (ok=164, fail=36)
+  220/243  (ok=178, fail=42)
+  240/243  (ok=190, fail=50)
+  243/243  (ok=191, fail=52)
+  Done 125729.03589: ok=191, fail=52  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/125729.03589
+
+=== Equilibrium 2/100: 125730.02445 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125730.02445
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125730_2.4_2.5_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=15, fail=5)
+  40/243  (ok=33, fail=7)
+  60/243  (ok=52, fail=8)
+  80/243  (ok=72, fail=8)
+  100/243  (ok=87, fail=13)
+  120/243  (ok=102, fail=18)
+  140/243  (ok=121, fail=19)
+  160/243  (ok=136, fail=24)
+  180/243  (ok=148, fail=32)
+  200/243  (ok=163, fail=37)
+  220/243  (ok=179, fail=41)
+  240/243  (ok=192, fail=48)
+  243/243  (ok=194, fail=49)
+  Done 125730.02445: ok=194, fail=49  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/125730.02445
+
+=== Equilibrium 3/100: 125731.02893 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125731.02893
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125731_2.825_2.925_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=16, fail=4)
+  40/243  (ok=34, fail=6)
+  60/243  (ok=53, fail=7)
+  80/243  (ok=73, fail=7)
+  100/243  (ok=88, fail=12)
+  120/243  (ok=105, fail=15)
+  140/243  (ok=124, fail=16)
+  160/243  (ok=140, fail=20)
+  180/243  (ok=153, fail=27)
+  200/243  (ok=167, fail=33)
+  220/243  (ok=182, fail=38)
+  240/243  (ok=195, fail=45)
+  243/243  (ok=196, fail=47)
+  Done 125731.02893: ok=196, fail=47  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/125731.02893
+
+=== Equilibrium 4/100: 125732.03508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125732.03508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125732_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=16, fail=4)
+  40/243  (ok=35, fail=5)
+  60/243  (ok=54, fail=6)
+  80/243  (ok=74, fail=6)
+  100/243  (ok=90, fail=10)
+  120/243  (ok=109, fail=11)
+  140/243  (ok=128, fail=12)
+  160/243  (ok=146, fail=14)
+  180/243  (ok=159, fail=21)
+  200/243  (ok=175, fail=25)
+  220/243  (ok=191, fail=29)
+  240/243  (ok=204, fail=36)
+  243/243  (ok=206, fail=37)
+  Done 125732.03508: ok=206, fail=37  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/125732.03508
+
+=== Equilibrium 5/100: 125761.03760 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125761.03760
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125761_3.73_3.83_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=16, fail=4)
+  40/243  (ok=35, fail=5)
+  60/243  (ok=54, fail=6)
+  80/243  (ok=74, fail=6)
+  100/243  (ok=89, fail=11)
+  120/243  (ok=107, fail=13)
+  140/243  (ok=126, fail=14)
+  160/243  (ok=136, fail=24)
+  180/243  (ok=150, fail=30)
+  200/243  (ok=166, fail=34)
+  220/243  (ok=183, fail=37)
+  240/243  (ok=197, fail=43)
+  243/243  (ok=199, fail=44)
+  Done 125761.03760: ok=199, fail=44  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/125761.03760
+
+=== Equilibrium 6/100: 125787.03894 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g125787.03894
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_125787_3.85_3.95_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=169, fail=11)
+  200/243  (ok=184, fail=16)
+  220/243  (ok=199, fail=21)
+  240/243  (ok=211, fail=29)
+  243/243  (ok=212, fail=31)
+  Done 125787.03894: ok=212, fail=31  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/125787.03894
+
+=== Equilibrium 7/100: 128398.04295 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128398.04295
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128398_4.25_4.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 128398.04295: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/128398.04295
+
+=== Equilibrium 8/100: 128413.04088 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128413.04088
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128413_4.05_4.15_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=209, fail=11)
+  240/243  (ok=225, fail=15)
+  243/243  (ok=228, fail=15)
+  Done 128413.04088: ok=228, fail=15  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/128413.04088
+
+=== Equilibrium 9/100: 128572.03809 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128572.03809
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128572_3.75_3.85_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=94, fail=6)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=153, fail=7)
+  180/243  (ok=168, fail=12)
+  200/243  (ok=185, fail=15)
+  220/243  (ok=203, fail=17)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 128572.03809: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/128572.03809
+
+=== Equilibrium 10/100: 128578.03658 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g128578.03658
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_128578_3.6_3.7_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=219, fail=21)
+  243/243  (ok=222, fail=21)
+  Done 128578.03658: ok=222, fail=21  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/128578.03658
+
+=== Equilibrium 11/100: 131499.04439 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131499.04439
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131499_4.4_4.5_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 131499.04439: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131499.04439
+
+=== Equilibrium 12/100: 131711.03067 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131711.03067
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131711_3.0_3.1_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 131711.03067: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131711.03067
+
+=== Equilibrium 13/100: 131712.04009 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131712.04009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131712_3.95_4.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=17, fail=3)
+  40/243  (ok=36, fail=4)
+  60/243  (ok=56, fail=4)
+  80/243  (ok=76, fail=4)
+  100/243  (ok=93, fail=7)
+  120/243  (ok=112, fail=8)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=166, fail=14)
+  200/243  (ok=182, fail=18)
+  220/243  (ok=199, fail=21)
+  240/243  (ok=213, fail=27)
+  243/243  (ok=215, fail=28)
+  Done 131712.04009: ok=215, fail=28  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131712.04009
+
+=== Equilibrium 14/100: 131922.04192 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131922.04192
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131922_4.125_4.225_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=169, fail=11)
+  200/243  (ok=185, fail=15)
+  220/243  (ok=201, fail=19)
+  240/243  (ok=214, fail=26)
+  243/243  (ok=216, fail=27)
+  Done 131922.04192: ok=216, fail=27  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131922.04192
+
+=== Equilibrium 15/100: 131923.03394 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131923.03394
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131923_3.35_3.45_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=168, fail=12)
+  200/243  (ok=183, fail=17)
+  220/243  (ok=199, fail=21)
+  240/243  (ok=211, fail=29)
+  243/243  (ok=213, fail=30)
+  Done 131923.03394: ok=213, fail=30  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131923.03394
+
+=== Equilibrium 16/100: 131996.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131996.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131996_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=225, fail=15)
+  243/243  (ok=228, fail=15)
+  Done 131996.03020: ok=228, fail=15  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131996.03020
+
+=== Equilibrium 17/100: 131997.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131997.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131997_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=148, fail=12)
+  180/243  (ok=165, fail=15)
+  200/243  (ok=183, fail=17)
+  220/243  (ok=202, fail=18)
+  240/243  (ok=219, fail=21)
+  243/243  (ok=222, fail=21)
+  Done 131997.03020: ok=222, fail=21  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131997.03020
+
+=== Equilibrium 18/100: 131999.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g131999.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_131999_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=131, fail=9)
+  160/243  (ok=146, fail=14)
+  180/243  (ok=163, fail=17)
+  200/243  (ok=181, fail=19)
+  220/243  (ok=200, fail=20)
+  240/243  (ok=217, fail=23)
+  243/243  (ok=220, fail=23)
+  Done 131999.03020: ok=220, fail=23  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/131999.03020
+
+=== Equilibrium 19/100: 132000.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132000.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132000_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=186, fail=14)
+  220/243  (ok=204, fail=16)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 132000.03020: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132000.03020
+
+=== Equilibrium 20/100: 132002.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132002.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132002_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=17, fail=3)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=186, fail=14)
+  220/243  (ok=204, fail=16)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 132002.03020: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132002.03020
+
+=== Equilibrium 21/100: 132003.03021 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132003.03021
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132003_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=229, fail=11)
+  243/243  (ok=232, fail=11)
+  Done 132003.03021: ok=232, fail=11  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132003.03021
+
+=== Equilibrium 22/100: 132006.03004 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132006.03004
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132006_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=193, fail=7)
+  220/243  (ok=213, fail=7)
+  240/243  (ok=231, fail=9)
+  243/243  (ok=234, fail=9)
+  Done 132006.03004: ok=234, fail=9  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132006.03004
+
+=== Equilibrium 23/100: 132007.01288 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132007.01288
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132007_1.25_1.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=193, fail=7)
+  220/243  (ok=213, fail=7)
+  240/243  (ok=232, fail=8)
+  243/243  (ok=235, fail=8)
+  Done 132007.01288: ok=235, fail=8  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132007.01288
+
+=== Equilibrium 24/100: 132009.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132009.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132009_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=225, fail=15)
+  243/243  (ok=228, fail=15)
+  Done 132009.03020: ok=228, fail=15  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132009.03020
+
+=== Equilibrium 25/100: 132010.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132010.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132010_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 132010.03020: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132010.03020
+
+=== Equilibrium 26/100: 132011.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132011.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132011_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=226, fail=14)
+  243/243  (ok=229, fail=14)
+  Done 132011.03020: ok=229, fail=14  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132011.03020
+
+=== Equilibrium 27/100: 132013.02771 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132013.02771
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132013_2.7_2.8_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=221, fail=19)
+  243/243  (ok=224, fail=19)
+  Done 132013.02771: ok=224, fail=19  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132013.02771
+
+=== Equilibrium 28/100: 132014.02721 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132014.02721
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132014_2.65_2.75_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=222, fail=21)
+  Done 132014.02721: ok=222, fail=21  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132014.02721
+
+=== Equilibrium 29/100: 132016.03020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132016.03020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132016_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=169, fail=11)
+  200/243  (ok=185, fail=15)
+  220/243  (ok=202, fail=18)
+  240/243  (ok=216, fail=24)
+  243/243  (ok=218, fail=25)
+  Done 132016.03020: ok=218, fail=25  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132016.03020
+
+=== Equilibrium 30/100: 132018.02020 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132018.02020
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132018_1.95_2.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=221, fail=19)
+  243/243  (ok=224, fail=19)
+  Done 132018.02020: ok=224, fail=19  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132018.02020
+
+=== Equilibrium 31/100: 132019.01620 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132019.01620
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132019_1.55_1.65_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=193, fail=7)
+  220/243  (ok=213, fail=7)
+  240/243  (ok=231, fail=9)
+  243/243  (ok=234, fail=9)
+  Done 132019.01620: ok=234, fail=9  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132019.01620
+
+=== Equilibrium 32/100: 132020.01965 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g132020.01965
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_132020_1.902_2.002_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=20, fail=0)
+  40/243  (ok=40, fail=0)
+  60/243  (ok=60, fail=0)
+  80/243  (ok=80, fail=0)
+  100/243  (ok=99, fail=1)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=178, fail=2)
+  200/243  (ok=198, fail=2)
+  220/243  (ok=218, fail=2)
+  240/243  (ok=237, fail=3)
+  243/243  (ok=240, fail=3)
+  Done 132020.01965: ok=240, fail=3  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/132020.01965
+
+=== Equilibrium 33/100: 133103.03535 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133103.03535
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133103_3.505_3.605_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=222, fail=18)
+  243/243  (ok=225, fail=18)
+  Done 133103.03535: ok=225, fail=18  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133103.03535
+
+=== Equilibrium 34/100: 133137.03209 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133137.03209
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133137_3.15_3.25_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=17, fail=3)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=94, fail=6)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=167, fail=13)
+  200/243  (ok=183, fail=17)
+  220/243  (ok=199, fail=21)
+  240/243  (ok=212, fail=28)
+  243/243  (ok=214, fail=29)
+  Done 133137.03209: ok=214, fail=29  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133137.03209
+
+=== Equilibrium 35/100: 133827.02995 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133827.02995
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133827_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=150, fail=10)
+  180/243  (ok=166, fail=14)
+  200/243  (ok=183, fail=17)
+  220/243  (ok=202, fail=18)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 133827.02995: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133827.02995
+
+=== Equilibrium 36/100: 133831.03509 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133831.03509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133831_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=224, fail=16)
+  243/243  (ok=227, fail=16)
+  Done 133831.03509: ok=227, fail=16  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133831.03509
+
+=== Equilibrium 37/100: 133836.03482 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133836.03482
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133836_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 133836.03482: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133836.03482
+
+=== Equilibrium 38/100: 133837.02009 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133837.02009
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133837_1.96_2.06_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 133837.02009: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133837.02009
+
+=== Equilibrium 39/100: 133838.03068 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g133838.03068
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_133838_3.0_3.1_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 133838.03068: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/133838.03068
+
+=== Equilibrium 40/100: 136047.03244 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136047.03244
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136047_3.2_3.3_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 136047.03244: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136047.03244
+
+=== Equilibrium 41/100: 136051.03292 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136051.03292
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136051_3.25_3.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 136051.03292: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136051.03292
+
+=== Equilibrium 42/100: 136055.03992 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136055.03992
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136055_3.95_4.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 136055.03992: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136055.03992
+
+=== Equilibrium 43/100: 136056.03531 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136056.03531
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136056_3.5_3.6_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=229, fail=11)
+  243/243  (ok=232, fail=11)
+  Done 136056.03531: ok=232, fail=11  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136056.03531
+
+=== Equilibrium 44/100: 136057.03231 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136057.03231
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136057_3.2_3.3_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=149, fail=11)
+  180/243  (ok=167, fail=13)
+  200/243  (ok=185, fail=15)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 136057.03231: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136057.03231
+
+=== Equilibrium 45/100: 136061.03270 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136061.03270
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136061_3.225_3.325_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=228, fail=12)
+  243/243  (ok=231, fail=12)
+  Done 136061.03270: ok=231, fail=12  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136061.03270
+
+=== Equilibrium 46/100: 136062.03631 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136062.03631
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136062_3.6_3.7_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=229, fail=11)
+  243/243  (ok=232, fail=11)
+  Done 136062.03631: ok=232, fail=11  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136062.03631
+
+=== Equilibrium 47/100: 136068.02481 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136068.02481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136068_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=151, fail=9)
+  180/243  (ok=169, fail=11)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=225, fail=15)
+  243/243  (ok=228, fail=15)
+  Done 136068.02481: ok=228, fail=15  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136068.02481
+
+=== Equilibrium 48/100: 136069.03401 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136069.03401
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136069_3.35_3.45_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=76, fail=4)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=149, fail=11)
+  180/243  (ok=168, fail=12)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=226, fail=14)
+  243/243  (ok=229, fail=14)
+  Done 136069.03401: ok=229, fail=14  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136069.03401
+
+=== Equilibrium 49/100: 136070.03492 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136070.03492
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136070_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=36, fail=4)
+  60/243  (ok=56, fail=4)
+  80/243  (ok=75, fail=5)
+  100/243  (ok=94, fail=6)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=148, fail=12)
+  180/243  (ok=167, fail=13)
+  200/243  (ok=186, fail=14)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=225, fail=15)
+  243/243  (ok=228, fail=15)
+  Done 136070.03492: ok=228, fail=15  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136070.03492
+
+=== Equilibrium 50/100: 136071.03631 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136071.03631
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136071_3.6_3.7_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=153, fail=7)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=230, fail=10)
+  243/243  (ok=233, fail=10)
+  Done 136071.03631: ok=233, fail=10  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136071.03631
+
+=== Equilibrium 51/100: 136073.03291 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136073.03291
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136073_3.25_3.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 136073.03291: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136073.03291
+
+=== Equilibrium 52/100: 136093.03491 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136093.03491
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136093_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=226, fail=14)
+  243/243  (ok=229, fail=14)
+  Done 136093.03491: ok=229, fail=14  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136093.03491
+
+=== Equilibrium 53/100: 136186.03331 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136186.03331
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136186_3.3_3.4_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=222, fail=18)
+  243/243  (ok=225, fail=18)
+  Done 136186.03331: ok=225, fail=18  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136186.03331
+
+=== Equilibrium 54/100: 136192.03131 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136192.03131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136192_3.1_3.2_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 136192.03131: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136192.03131
+
+=== Equilibrium 55/100: 136193.02593 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136193.02593
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136193_2.55_2.65_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=221, fail=19)
+  243/243  (ok=224, fail=19)
+  Done 136193.02593: ok=224, fail=19  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136193.02593
+
+=== Equilibrium 56/100: 136194.03593 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136194.03593
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136194_3.55_3.65_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 136194.03593: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136194.03593
+
+=== Equilibrium 57/100: 136210.02131 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136210.02131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136210_2.1_2.2_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=169, fail=11)
+  200/243  (ok=185, fail=15)
+  220/243  (ok=203, fail=17)
+  240/243  (ok=217, fail=23)
+  243/243  (ok=220, fail=23)
+  Done 136210.02131: ok=220, fail=23  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136210.02131
+
+=== Equilibrium 58/100: 136211.02093 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136211.02093
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136211_2.05_2.15_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 136211.02093: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136211.02093
+
+=== Equilibrium 59/100: 136212.02093 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136212.02093
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136212_2.05_2.15_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=169, fail=11)
+  200/243  (ok=185, fail=15)
+  220/243  (ok=203, fail=17)
+  240/243  (ok=217, fail=23)
+  243/243  (ok=220, fail=23)
+  Done 136212.02093: ok=220, fail=23  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136212.02093
+
+=== Equilibrium 60/100: 136213.02131 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136213.02131
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136213_2.1_2.2_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=94, fail=6)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=153, fail=7)
+  180/243  (ok=168, fail=12)
+  200/243  (ok=184, fail=16)
+  220/243  (ok=202, fail=18)
+  240/243  (ok=216, fail=24)
+  243/243  (ok=219, fail=24)
+  Done 136213.02131: ok=219, fail=24  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136213.02131
+
+=== Equilibrium 61/100: 136852.04027 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g136852.04027
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_136852_3.955_4.055_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=219, fail=21)
+  243/243  (ok=222, fail=21)
+  Done 136852.04027: ok=222, fail=21  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/136852.04027
+
+=== Equilibrium 62/100: 137539.03579 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g137539.03579
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_137539_3.535_3.635_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 137539.03579: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/137539.03579
+
+=== Equilibrium 63/100: 138431.03481 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138431.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138431_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=223, fail=17)
+  243/243  (ok=226, fail=17)
+  Done 138431.03481: ok=226, fail=17  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/138431.03481
+
+=== Equilibrium 64/100: 138432.03744 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138432.03744
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138432_3.7_3.8_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 138432.03744: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/138432.03744
+
+=== Equilibrium 65/100: 138433.03729 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138433.03729
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138433_3.7_3.8_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 138433.03729: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/138433.03729
+
+=== Equilibrium 66/100: 138434.03481 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138434.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138434_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 138434.03481: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/138434.03481
+
+=== Equilibrium 67/100: 138435.03481 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g138435.03481
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_138435_3.45_3.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 138435.03481: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/138435.03481
+
+=== Equilibrium 68/100: 142341.02000 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142341.02000
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142341_1.95_2.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 142341.02000: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/142341.02000
+
+=== Equilibrium 69/100: 142342.03900 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142342.03900
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142342_3.85_3.95_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=222, fail=18)
+  243/243  (ok=224, fail=19)
+  Done 142342.03900: ok=224, fail=19  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/142342.03900
+
+=== Equilibrium 70/100: 142343.02110 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142343.02110
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142343_2.05_2.15_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=222, fail=18)
+  243/243  (ok=225, fail=18)
+  Done 142343.02110: ok=225, fail=18  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/142343.02110
+
+=== Equilibrium 71/100: 142347.02100 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142347.02100
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142347_2.05_2.15_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=209, fail=11)
+  240/243  (ok=226, fail=14)
+  243/243  (ok=229, fail=14)
+  Done 142347.02100: ok=229, fail=14  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/142347.02100
+
+=== Equilibrium 72/100: 142348.03300 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142348.03300
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142348_3.25_3.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=118, fail=2)
+  140/243  (ok=138, fail=2)
+  160/243  (ok=158, fail=2)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=222, fail=18)
+  243/243  (ok=225, fail=18)
+  Done 142348.03300: ok=225, fail=18  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/142348.03300
+
+=== Equilibrium 73/100: 142349.02271 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g142349.02271
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_142349_2.2_2.3_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=219, fail=21)
+  243/243  (ok=222, fail=21)
+  Done 142349.02271: ok=222, fail=21  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/142349.02271
+
+=== Equilibrium 74/100: 144367.02489 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144367.02489
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144367_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=219, fail=21)
+  243/243  (ok=222, fail=21)
+  Done 144367.02489: ok=222, fail=21  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144367.02489
+
+=== Equilibrium 75/100: 144368.04008 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144368.04008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144368_3.95_4.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 144368.04008: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144368.04008
+
+=== Equilibrium 76/100: 144374.02509 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144374.02509
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144374_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=153, fail=7)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=189, fail=11)
+  220/243  (ok=208, fail=12)
+  240/243  (ok=225, fail=15)
+  243/243  (ok=228, fail=15)
+  Done 144374.02509: ok=228, fail=15  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144374.02509
+
+=== Equilibrium 77/100: 144376.02503 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144376.02503
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144376_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=227, fail=13)
+  243/243  (ok=230, fail=13)
+  Done 144376.02503: ok=230, fail=13  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144376.02503
+
+=== Equilibrium 78/100: 144378.03347 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144378.03347
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144378_3.3_3.4_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=17, fail=3)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=94, fail=6)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=153, fail=7)
+  180/243  (ok=167, fail=13)
+  200/243  (ok=183, fail=17)
+  220/243  (ok=201, fail=19)
+  240/243  (ok=215, fail=25)
+  243/243  (ok=218, fail=25)
+  Done 144378.03347: ok=218, fail=25  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144378.03347
+
+=== Equilibrium 79/100: 144380.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144380.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144380_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=222, fail=18)
+  243/243  (ok=225, fail=18)
+  Done 144380.02508: ok=225, fail=18  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144380.02508
+
+=== Equilibrium 80/100: 144382.02494 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144382.02494
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144382_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=187, fail=13)
+  220/243  (ok=205, fail=15)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 144382.02494: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144382.02494
+
+=== Equilibrium 81/100: 144383.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144383.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144383_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=221, fail=19)
+  243/243  (ok=224, fail=19)
+  Done 144383.02508: ok=224, fail=19  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144383.02508
+
+=== Equilibrium 82/100: 144384.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144384.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144384_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=113, fail=7)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=188, fail=12)
+  220/243  (ok=207, fail=13)
+  240/243  (ok=224, fail=16)
+  243/243  (ok=227, fail=16)
+  Done 144384.02508: ok=227, fail=16  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144384.02508
+
+=== Equilibrium 83/100: 144385.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144385.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144385_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=209, fail=11)
+  240/243  (ok=226, fail=14)
+  243/243  (ok=229, fail=14)
+  Done 144385.02508: ok=229, fail=14  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144385.02508
+
+=== Equilibrium 84/100: 144388.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144388.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144388_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=228, fail=12)
+  243/243  (ok=231, fail=12)
+  Done 144388.02508: ok=231, fail=12  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144388.02508
+
+=== Equilibrium 85/100: 144389.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144389.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144389_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=39, fail=1)
+  60/243  (ok=59, fail=1)
+  80/243  (ok=79, fail=1)
+  100/243  (ok=98, fail=2)
+  120/243  (ok=117, fail=3)
+  140/243  (ok=137, fail=3)
+  160/243  (ok=157, fail=3)
+  180/243  (ok=175, fail=5)
+  200/243  (ok=193, fail=7)
+  220/243  (ok=212, fail=8)
+  240/243  (ok=229, fail=11)
+  243/243  (ok=232, fail=11)
+  Done 144389.02508: ok=232, fail=11  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144389.02508
+
+=== Equilibrium 86/100: 144515.02008 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144515.02008
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144515_1.95_2.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=135, fail=5)
+  160/243  (ok=155, fail=5)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=191, fail=9)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=229, fail=11)
+  243/243  (ok=232, fail=11)
+  Done 144515.02008: ok=232, fail=11  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144515.02008
+
+=== Equilibrium 87/100: 144522.02647 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144522.02647
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144522_2.6_2.7_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=170, fail=10)
+  200/243  (ok=186, fail=14)
+  220/243  (ok=204, fail=16)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 144522.02647: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144522.02647
+
+=== Equilibrium 88/100: 144523.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144523.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144523_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=17, fail=3)
+  40/243  (ok=36, fail=4)
+  60/243  (ok=56, fail=4)
+  80/243  (ok=76, fail=4)
+  100/243  (ok=93, fail=7)
+  120/243  (ok=112, fail=8)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=166, fail=14)
+  200/243  (ok=182, fail=18)
+  220/243  (ok=200, fail=20)
+  240/243  (ok=214, fail=26)
+  243/243  (ok=217, fail=26)
+  Done 144523.02508: ok=217, fail=26  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144523.02508
+
+=== Equilibrium 89/100: 144524.02708 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144524.02708
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144524_2.65_2.75_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=147, fail=13)
+  180/243  (ok=164, fail=16)
+  200/243  (ok=182, fail=18)
+  220/243  (ok=201, fail=19)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 144524.02708: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144524.02708
+
+=== Equilibrium 90/100: 144525.02647 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144525.02647
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144525_2.6_2.7_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=131, fail=9)
+  160/243  (ok=149, fail=11)
+  180/243  (ok=166, fail=14)
+  200/243  (ok=184, fail=16)
+  220/243  (ok=203, fail=17)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 144525.02647: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144525.02647
+
+=== Equilibrium 91/100: 144528.02608 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144528.02608
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144528_2.55_2.65_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=134, fail=6)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=172, fail=8)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=209, fail=11)
+  240/243  (ok=226, fail=14)
+  243/243  (ok=229, fail=14)
+  Done 144528.02608: ok=229, fail=14  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144528.02608
+
+=== Equilibrium 92/100: 144529.02508 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144529.02508
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144529_2.45_2.55_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=211, fail=9)
+  240/243  (ok=228, fail=12)
+  243/243  (ok=231, fail=12)
+  Done 144529.02508: ok=231, fail=12  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144529.02508
+
+=== Equilibrium 93/100: 144977.03252 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144977.03252
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144977_3.2_3.3_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=150, fail=10)
+  180/243  (ok=168, fail=12)
+  200/243  (ok=186, fail=14)
+  220/243  (ok=206, fail=14)
+  240/243  (ok=224, fail=16)
+  243/243  (ok=227, fail=16)
+  Done 144977.03252: ok=227, fail=16  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144977.03252
+
+=== Equilibrium 94/100: 144981.03000 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g144981.03000
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_144981_2.95_3.05_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=147, fail=13)
+  180/243  (ok=163, fail=17)
+  200/243  (ok=180, fail=20)
+  220/243  (ok=199, fail=21)
+  240/243  (ok=215, fail=25)
+  243/243  (ok=218, fail=25)
+  Done 144981.03000: ok=218, fail=25  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/144981.03000
+
+=== Equilibrium 95/100: 145125.03187 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145125.03187
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145125_3.15_3.25_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=17, fail=3)
+  40/243  (ok=36, fail=4)
+  60/243  (ok=56, fail=4)
+  80/243  (ok=76, fail=4)
+  100/243  (ok=93, fail=7)
+  120/243  (ok=112, fail=8)
+  140/243  (ok=131, fail=9)
+  160/243  (ok=151, fail=9)
+  180/243  (ok=164, fail=16)
+  200/243  (ok=180, fail=20)
+  220/243  (ok=196, fail=24)
+  240/243  (ok=209, fail=31)
+  243/243  (ok=211, fail=32)
+  Done 145125.03187: ok=211, fail=32  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/145125.03187
+
+=== Equilibrium 96/100: 145701.02166 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145701.02166
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145701_2.1_2.2_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=154, fail=6)
+  180/243  (ok=173, fail=7)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=212, fail=8)
+  240/243  (ok=231, fail=9)
+  243/243  (ok=234, fail=9)
+  Done 145701.02166: ok=234, fail=9  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/145701.02166
+
+=== Equilibrium 97/100: 145702.03309 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145702.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145702_3.25_3.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=156, fail=4)
+  180/243  (ok=174, fail=6)
+  200/243  (ok=192, fail=8)
+  220/243  (ok=212, fail=8)
+  240/243  (ok=230, fail=10)
+  243/243  (ok=233, fail=10)
+  Done 145702.03309: ok=233, fail=10  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/145702.03309
+
+=== Equilibrium 98/100: 145703.03309 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145703.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145703_3.25_3.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=96, fail=4)
+  120/243  (ok=115, fail=5)
+  140/243  (ok=132, fail=8)
+  160/243  (ok=149, fail=11)
+  180/243  (ok=166, fail=14)
+  200/243  (ok=183, fail=17)
+  220/243  (ok=202, fail=18)
+  240/243  (ok=218, fail=22)
+  243/243  (ok=221, fail=22)
+  Done 145703.03309: ok=221, fail=22  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/145703.03309
+
+=== Equilibrium 99/100: 145704.02266 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145704.02266
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145704_2.2_2.3_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=19, fail=1)
+  40/243  (ok=38, fail=2)
+  60/243  (ok=58, fail=2)
+  80/243  (ok=78, fail=2)
+  100/243  (ok=97, fail=3)
+  120/243  (ok=116, fail=4)
+  140/243  (ok=136, fail=4)
+  160/243  (ok=152, fail=8)
+  180/243  (ok=171, fail=9)
+  200/243  (ok=190, fail=10)
+  220/243  (ok=210, fail=10)
+  240/243  (ok=229, fail=11)
+  243/243  (ok=232, fail=11)
+  Done 145704.02266: ok=232, fail=11  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/145704.02266
+
+=== Equilibrium 100/100: 145705.03309 ===
+  g: /mnt/homes_global/jal2351/software/sc_inputs/gHighPerfHMode/g145705.03309
+  p: /mnt/homes_global/jal2351/software/sc_inputs/OMFITnc_HighPerfHMode/IDA_145705_3.25_3.35_.cdf
+  Building Saarelma-Connor base model...
+  Base model ready — starting free-parameter scan.
+  20/243  (ok=18, fail=2)
+  40/243  (ok=37, fail=3)
+  60/243  (ok=57, fail=3)
+  80/243  (ok=77, fail=3)
+  100/243  (ok=95, fail=5)
+  120/243  (ok=114, fail=6)
+  140/243  (ok=133, fail=7)
+  160/243  (ok=149, fail=11)
+  180/243  (ok=166, fail=14)
+  200/243  (ok=184, fail=16)
+  220/243  (ok=203, fail=17)
+  240/243  (ok=220, fail=20)
+  243/243  (ok=223, fail=20)
+  Done 145705.03309: ok=223, fail=20  → /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3/145705.03309
+
+All equilibria done. Saved under /mnt/homes_global/jal2351/software/saarelma-conner-ped/tests/SC_free_parameters/Snyder_database/scan_results_Snyder_N3
+Total successes=22386, failures=1914
+Total runtime: 7703.5 s (2h 08m 23.51s)
+Job finished at Thu Aug  6 11:52:28 AM EDT 2026
